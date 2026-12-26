@@ -1,0 +1,102 @@
+{
+  "mode": "synthetic sample",
+  "target": "192.168.1.0/24 (sample subset)",
+  "timestamp": "2026-01-01T00:00:00+00:00",
+  "elapsed_seconds": 0,
+  "checked_ports": [
+    22,
+    80,
+    443,
+    445,
+    3389
+  ],
+  "summary": {
+    "addresses": 4,
+    "observed": 3,
+    "named": 3,
+    "no_response": 1
+  },
+  "devices": [
+    {
+      "ip": "192.168.1.1",
+      "status": "observed",
+      "icmp_ms": 1.2,
+      "icmp_reply": true,
+      "netbios_name": "LAB-GATEWAY",
+      "workgroup": "LAB",
+      "netbios_entries": [
+        {
+          "name": "LAB-GATEWAY",
+          "suffix": 0,
+          "group": false
+        }
+      ],
+      "open_ports": [
+        443
+      ],
+      "port_results": {
+        "443": "open"
+      },
+      "mac": "02:00:00:00:00:01"
+    },
+    {
+      "ip": "192.168.1.10",
+      "status": "observed",
+      "icmp_ms": 2.7,
+      "icmp_reply": true,
+      "netbios_name": "LAB-SERVER",
+      "workgroup": "LAB",
+      "netbios_entries": [
+        {
+          "name": "LAB-SERVER",
+          "suffix": 0,
+          "group": false
+        }
+      ],
+      "open_ports": [
+        445,
+        3389
+      ],
+      "port_results": {
+        "445": "open",
+        "3389": "open"
+      },
+      "mac": "02:00:00:00:00:10"
+    },
+    {
+      "ip": "192.168.1.20",
+      "status": "observed",
+      "icmp_ms": 1.8,
+      "icmp_reply": true,
+      "netbios_name": "LAB-CLIENT",
+      "workgroup": "LAB",
+      "netbios_entries": [
+        {
+          "name": "LAB-CLIENT",
+          "suffix": 0,
+          "group": false
+        }
+      ],
+      "open_ports": [
+        445
+      ],
+      "port_results": {
+        "445": "open"
+      },
+      "mac": "02:00:00:00:00:20"
+    },
+    {
+      "ip": "192.168.1.21",
+      "status": "no response",
+      "icmp_ms": null,
+      "icmp_reply": false,
+      "netbios_name": null,
+      "workgroup": null,
+      "netbios_entries": [],
+      "open_ports": [],
+      "port_results": {},
+      "mac": null
+    }
+  ],
+  "limitations": "Synthetic demonstration only."
+}
